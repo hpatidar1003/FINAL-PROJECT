@@ -1,0 +1,8 @@
+# Core dependencies for Steganography Toolkit
+Pillow==10.4.0
+cryptography==43.0.1
+
+# Additional utilities
+pathlib2==2.3.7; python_version < "3.4"
+typing-extensions==4.8.0; python_version < "3.8"
+
