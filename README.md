@@ -133,32 +133,11 @@ steganography-toolkit/
 - **`utils.py`**: Advanced analysis tools and performance monitoring
 - **`demo.py`**: Comprehensive demonstration script
 
-## Development Journey
 
-This project represents my exploration into the fascinating field of steganography and digital forensics. I built this toolkit to understand how information can be hidden in plain sight within digital images, and to create a practical tool for educational and research purposes.
 
-### What I Learned
-- **LSB Techniques**: Deep dive into least significant bit manipulation
-- **Cryptography Integration**: Combining steganography with encryption for layered security
-- **Image Processing**: Working with PIL/Pillow for pixel-level manipulation
-- **GUI Development**: Creating intuitive interfaces with Tkinter
-- **CLI Design**: Building robust command-line tools with argparse
-- **Analysis Tools**: Implementing steganography detection and capacity analysis
-
-### Future Enhancements
-- Support for additional image formats (BMP, TIFF)
-- Advanced steganography algorithms (DCT-based)
-- Steganalysis detection capabilities
-- Batch processing features
-- Web-based interface
-
-## License
-MIT License - Feel free to use, modify, and distribute!
-
----
-
-*Built with ❤️ and Python*
+*Built with Python*
 
 ## Repository Information
 
 **GitHub Repository:** https://github.com/hpatidar1003/final-project-
+
